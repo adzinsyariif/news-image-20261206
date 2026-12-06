@@ -1,31 +1,23 @@
 #!/usr/bin/env python3
-"""Entry program for news-image-20261206 (Python 3.13, standard library).
+"""Copy the pre-rendered front page to the output directory.
 
-The front page is rendered ahead of time and committed as entry.png
-beside this file; the program's whole job is to copy those bytes to
-the output folder. The folder is $MAKEFUN_OUTPUT_DIR when that
-variable is set (local runs) and /output in the grader sandbox. The
-image is located from this script's own path through __file__, so the
-result does not depend on the working directory the grader starts in.
-Both grader runs copy the same committed file, so they agree byte for
-byte.
+The image is drawn ahead of time by build_image.py and committed as
+entry.png beside this file. At grading time this program only copies
+those bytes, so the result is identical on every run and needs no
+fonts, libraries or network.
 """
-
 import os
 import shutil
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-COMMITTED_IMAGE = HERE / "entry.png"
-OUTPUT_FOLDER = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 
-
-def run() -> None:
-    if not COMMITTED_IMAGE.is_file():
-        raise SystemExit(f"committed image not found: {COMMITTED_IMAGE}")
-    OUTPUT_FOLDER.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(COMMITTED_IMAGE, OUTPUT_FOLDER / "entry.png")
+def main():
+    here = Path(__file__).resolve().parent
+    source = here / "entry.png"
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source, out_dir / "entry.png")
 
 
 if __name__ == "__main__":
-    run()
+    main()

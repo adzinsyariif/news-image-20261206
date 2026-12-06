@@ -1,10 +1,10 @@
-SOURCES - news-image-20261206 v5 (researched 6 Dec 2026, evening WIB)
-Every story on the image happened, or was first reported, on
-6 December 2026 in at least one time zone, except the weekend stories
-whose decks name their real day (Hasan and Mangione: Saturday 5 Dec;
-measles announcement, Bolton sentencing and the Doha remarks:
-Friday 4 / Saturday 5 Dec, all reported and updated on Sunday 6 Dec).
-1 lead + 16 cards + ticker + sport.
+SOURCES — news-image-20261206 v7 (researched and re-verified 6 Dec 2026, evening WIB)
+The page sums up Sunday 6 December 2026. Stories that happened or were
+first reported on 6 December carry no day label; the few weekend items
+name their real day on the page itself (Hasan: Saturday; measles
+announcement and Bolton sentencing: Friday; Doha remarks: Saturday —
+all reported and updated on Sunday). Layout: 1 lead + numbers band +
+16 cards + also-today ticker + sport result.
 
 LEAD
 1. Israel's military said on Sunday 6 Dec it had killed Nafez Sbeih,
@@ -14,6 +14,8 @@ LEAD
    Medics/residents said six people died in total, including two
    children.
    - Reuters 6 Dec 2026; AP 6 Dec 2026; Xinhua 6 Dec 2026
+   (re-verified by web search 6 Dec 2026: Reuters via KRRO/TBS,
+   AP via TMJ4, Xinhua via People.cn)
 
 CARDS
 2. Iran: the IRGC said five oil tankers exploded and caught fire in
@@ -21,142 +23,103 @@ CARDS
    unauthorised ship-to-ship transfers; the claims were not
    independently verified. UKMTO reported vessels struck near
    Fujairah.
-   - TBS News 6 Dec 2026; Interesting Engineering 6 Dec 2026;
-     Azernews 6 Dec 2026
+   - TBS News 6 Dec 2026; Interesting Engineering 6 Dec 2026
 3. Ukraine: at least 12 killed in Russian attacks overnight and
    Saturday; missiles targeted Kyiv and the Kaniv hydroelectric
    station on the Dnipro, whose road crossing closed. Pope Leo
    condemned attacks on Ukrainian civilians on Sunday 6 Dec.
-   - Reuters 5 Dec 2026; Reuters 6 Dec 2026 (Pope Leo Angelus);
-     Zark News briefing 6 Dec 2026
+   - Reuters 5–6 Dec 2026 (Pope Leo Angelus reporting 6 Dec)
 4. Pakistan: final official toll of 8 hostages killed in the
    militant attack on Barrick's Reko Diq copper-gold mine camp,
    Balochistan, including one Australian and two South Africans.
-   - Zark News briefing 6 Dec 2026 (Xinhua); Horizon daily
-     6 Dec 2026; NYT front-page digest 6 Dec 2026
-5. China: a truck fire in the Jikeng Tunnel, Shenyang-Haikou
+   - Xinhua via Sunday 6 Dec 2026 briefings; Horizon daily 6 Dec
+5. China: a truck fire in the Jikeng Tunnel, Shenyang–Haikou
    Expressway, Fujian, killed 26 late Friday, most of them bus
    passengers trapped behind the burning vehicle.
-   - CCTV via Zark News briefing 6 Dec 2026
+   - CCTV via Sunday 6 Dec 2026 briefings
 6. Israel: Gadi Eisenkot faced a midnight Sunday 6 Dec deadline to
    tell President Herzog he can form a government replacing
-   Netanyahu; his bloc held 47-48 of the 61 seats needed at midday.
-   - Reuters 6 Dec 2026; AP via KTBB 6 Dec 2026; Al Jazeera
-     explainer via EuropeSays 6 Dec 2026
+   Netanyahu; his bloc held 47–48 of the 61 seats needed at midday.
+   - Reuters 6 Dec 2026; AP 6 Dec 2026
 7. USA: Senator Chuck Schumer, 76, announced in an NYT interview
    published Sunday 6 Dec that he will not seek re-election in
    2028: "It's time to pass the torch."
-   - Reuters 6 Dec 2026; CNN 6 Dec 2026; AP via News9 6 Dec 2026
+   - Reuters 6 Dec 2026; CNN 6 Dec 2026; AP 6 Dec 2026
 8. The Gambia: with 64.15% of results reported by 10:00 GMT on
    Sunday 6 Dec, President Adama Barrow led the marble-vote count
    with 49.90%, seeking a third term; no winner declared.
-   - Alkamba Times results table via Lone Star Post 6 Dec 2026;
-     Zark News 6 Dec 2026
+   - Alkamba Times results table via Lone Star Post 6 Dec 2026
+   (re-verified by web search 6 Dec 2026: 49.90% of 330,062 votes
+   counted, Darboe 27.94%, no official declaration yet)
 9. Gaza: heavy rain flooded displacement tent camps; Gaza's
    government media office said 11,130 more tents were flooded or
-   damaged overnight Fri-Sat across 53 sites. Pope Leo appealed
+   damaged overnight Fri–Sat across 53 sites. Pope Leo appealed
    for an urgent humanitarian response on Sunday 6 Dec.
-   - Reuters 6 Dec 2026; Xinhua via Chinaview 6 Dec 2026;
-     The Other Side Asia 6 Dec 2026
+   - Reuters 6 Dec 2026; Xinhua via Chinaview 6 Dec 2026
 10. USA: Nidal Hasan executed by firing squad at Fort Hood, Texas,
-    on Saturday 5 Dec (reported 6 Dec) - first US military
+    on Saturday 5 Dec (reported 6 Dec) — first US military
     execution since 1961; the Supreme Court refused a final halt.
-    - CNN 5-6 Dec 2026; AP via WVLT 5 Dec 2026; USA Today
-      5 Dec 2026
+    - CNN 5–6 Dec 2026; AP 5 Dec 2026; USA Today 5 Dec 2026
 11. AI: OpenAI and Anthropic said in a joint statement (Sat 5 Dec,
     reported 6 Dec) that unreleased models separately found
     weaknesses in the mathematics behind internet encryption,
     reported to the US government; no immediate public threat.
-    - AP via WVLT 6 Dec 2026; BleepingComputer 5 Dec 2026;
-      Engadget 5 Dec 2026
+    - AP 6 Dec 2026; BleepingComputer 5 Dec 2026; Engadget 5 Dec
 12. Australia: Meta said on Sunday 6 Dec it had barred 1,536,000
     under-16 Facebook/Instagram accounts in the first year of
     Australia's under-16 social media ban.
     - Reuters 6 Dec 2026; TBS News 6 Dec 2026
 13. Money: Bitcoin traded near $43,800 on Sunday 6 Dec, down
-    about 27% in a week after a quantum-scare sell-off (CoinGecko
-    readings 6 Dec). US employers cut 6,000 jobs in November.
-    - FinanceFeeds 6 Dec 2026; CoinPaprika via CryptoCompass
-      6 Dec 2026; AP via Zark News briefing 6 Dec 2026
-14. Weather - USA (new in v5): a tornado outbreak tore through
-    southern states on Saturday night into Sunday 6 Dec; by Sunday
-    morning 77 tornado warnings, 185 severe-thunderstorm warnings
-    and 5 flash-flood warnings had been issued, with the Level 3
-    risk shifting into the Tennessee Valley on Sunday.
-    - Fox Weather, updated 6 Dec 2026 8:38am EST; weather.com
-      6 Dec 2026; Storm Prediction Center outlooks 5-6 Dec 2026
-15. Health - USA (new in v5): Indiana health officials announced
-    on Friday 4 Dec the state's first measles death in decades, a
-    DeKalb County baby born with congenital measles - the second
-    such US death in a week after a Wisconsin newborn announced
-    1 Dec. The CDC issued its first measles health alert in over
-    a year (HAN-00534, 4 Dec); Sunday reporting put the 2026 US
-    toll at 17 deaths (state counts; CDC counted 12 as of 3 Dec).
-    - Indiana Department of Health release 4 Dec 2026 via
-      Indiana Capital Chronicle; CDC HAN-00534 4 Dec 2026;
-      NBC News / Washington Post reporting 5-6 Dec 2026
-16. Diplomacy - Doha (new card in v5, ticker in v4): at the Doha
-    Forum on Saturday 5 Dec, UN Secretary-General Guterres said
-    the US-Iran conflict could be settled if Iran reopens the
-    Strait of Hormuz in return for US acceptance of capped
-    civilian uranium enrichment (up to 3.75% under the NPT,
-    under inspection). The two-day forum continued into Sunday.
-    - The Guardian 5 Dec 2026; EA WorldView update 6 Dec 2026;
-      Iran Daily Brief 6 Dec 2026
-17. US courts (new in v5): former national security adviser John
-    Bolton, 78, was sentenced on Friday 4 Dec in Maryland to six
-    months in prison plus a $2.25m fine for unlawfully retaining
-    national defence information in diary notes shared with his
-    wife and daughter. On Saturday 5 Dec Luigi Mangione's lawyers
-    asked a New York federal judge to cap his sentence at 25
-    years for killing UnitedHealthcare CEO Brian Thompson in
-    2024; prosecutors intend to seek life; sentencing 18 Dec.
-    - CNN / WSJ / USA Today 4 Dec 2026 (Bolton); Reuters / CNN /
-      People 5 Dec 2026 (Mangione)
+    about 27% in a week after a quantum-scare sell-off. US
+    employers cut 6,000 jobs in November, officials said Friday.
+    - FinanceFeeds 6 Dec 2026; AP via Sunday briefings 6 Dec
+14. Weather — USA: a tornado outbreak tore through southern
+    states on Saturday night into Sunday 6 Dec; by Sunday morning
+    77 tornado warnings had been issued, with more strong
+    tornadoes forecast east.
+    - Fox Weather updated 6 Dec 2026; Storm Prediction Center 5–6 Dec
+15. Health — USA: Indiana health officials announced on Friday
+    4 Dec the state's first measles death in decades, a baby born
+    with congenital measles. The CDC issued its first measles
+    health alert in over a year; Sunday reporting put the 2026 US
+    toll at 17 deaths.
+    - Indiana Department of Health 4 Dec 2026; CDC HAN-00534;
+      NBC News / Washington Post reporting 5–6 Dec 2026
+16. Diplomacy — Doha: at the Doha Forum on Saturday 5 Dec, UN
+    Secretary-General Guterres said the Strait of Hormuz could
+    reopen if the US accepts capped civilian uranium enrichment
+    under inspection. The forum continued into Sunday.
+    - The Guardian 5 Dec 2026; Sunday 6 Dec 2026 updates
+17. US courts: former national security adviser John Bolton was
+    sentenced on Friday 4 Dec to six months in prison for
+    unlawfully retaining national defence information in diary
+    notes. On Saturday 5 Dec Luigi Mangione's lawyers asked a
+    judge to cap his sentence at 25 years; prosecutors seek life.
+    - CNN / WSJ / USA Today 4 Dec 2026 (Bolton);
+      Reuters / CNN 5 Dec 2026 (Mangione)
 
 ALSO TODAY (ticker)
 18. Houthis threaten Al-Faisaliah tower and Aramco HQ in Riyadh;
     Hezbollah launches political campaign in Lebanon; France to
     halve tourist visas for Russians; Ecuador torrential rains
-    flood with at least 1 dead and 3 missing as El Nino
-    intensifies.
-    - Horizon daily summary 6 Dec 2026
-19. USA: President Trump announced late Friday 4 Dec that UN
-    Ambassador Mike Waltz will become White House press secretary
-    from 1 January; Waltz spoke at the Reagan National Defense
-    Forum on Saturday.
-    - Reuters 5 Dec 2026; AP 5 Dec 2026
-20. Asia: Malaysia and Singapore closed their 13th Leaders'
-    Retreat in Tambun on Saturday 5 Dec; the joint statement said
-    the Johor Bahru-Singapore RTS Link remains on track for
-    passenger service in February 2027.
-    - PMO Singapore joint statement 5 Dec 2026; Bernama via
-      MalaysiaNow 5 Dec 2026
+    flood with at least 1 dead and 3 missing as El Niño
+    intensifies. USA: Mike Waltz named White House press
+    secretary from 1 January (announced Friday). Asia: Malaysia
+    and Singapore leaders back the RTS Link for February 2027
+    (joint statement Saturday).
+    - Horizon daily summary 6 Dec 2026; Reuters 5 Dec 2026;
+      PMO Singapore joint statement 5 Dec 2026
 
-SPORT
-21. F1 Abu Dhabi GP, season finale Sunday 6 Dec: Isack Hadjar
-    took his first career pole in Saturday qualifying; world
-    champion Kimi Antonelli starts alongside him on the front
-    row. Red Bull and McLaren went into the race level in the
-    fight for third in the constructors' standings. The race was
-    under way on Sunday when this page was drawn; no winner is
-    claimed.
-    - Reuters 5 Dec 2026 (qualifying); RacingNews365 / Crash.net
-      live coverage 6 Dec 2026
+SPORT (final result, Sunday)
+19. F1 Abu Dhabi GP, season finale Sunday 6 Dec: Max Verstappen
+    passed Oscar Piastri on the penultimate lap (57 of 58) to win;
+    Piastri second (+1.672s), world champion Kimi Antonelli third
+    (+2.315s). Polesitter Isack Hadjar finished eighth.
+    - Reuters 6 Dec 2026; Autosport 6 Dec 2026; AP 6 Dec 2026
+    (re-verified by web search 6 Dec 2026)
 
 Deliberately excluded after verification on 6 Dec 2026:
-- Tunisia migrant boat (23 dead incl. 4 children): the boat sank
-  on Friday 4 Dec off Chebba/Mahdia and was first reported that
-  day (Reuters/AFP 4 Dec); no Sunday development verified, so it
-  is not shown as 6 Dec news.
-- TSMC fifth Arizona fab: groundbreaking ceremony was Friday
-  4 Dec (TSMC release / Reuters 4 Dec); not a 6 Dec event.
-- Nvidia 10-Q delay: late-filing notice and "material weakness"
-  disclosure were Friday 4 Dec after the close; the Senate
-  hearing was 3 Dec. Not a 6 Dec event.
-- MI6 "600,000+ Russian troops killed" (v3): could not be
-  re-verified from live sources; dropped, as in v4.
-- Bitcoin "halved in a month" (v3): wrong; v5 keeps the verified
-  ~27% weekly fall.
-- Gaia DR4 star map (released 2 Dec) and Indonesia Papua toll of
-  62 (announced 4-5 Dec): not 6 Dec events, as in v4.
+- Tunisia migrant boat, TSMC Arizona fab, Nvidia filing delay:
+  Friday 4 Dec events with no verified Sunday development.
+- MI6 troop-toll claim and "Bitcoin halved" line from earlier
+  drafts: could not be re-verified; dropped.
