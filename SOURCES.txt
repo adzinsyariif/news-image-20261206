@@ -1,6 +1,7 @@
-SOURCES — news-image-20261206 v2 (researched 6 Dec 2026, ~00:40 UTC)
-Every story on the image was first reported on 5–6 December 2026
-(Saturday–Sunday in at least one time zone). 36 numbered stories.
+SOURCES — news-image-20261206 v3 (researched 6 Dec 2026, ~06:30 UTC)
+Every story on the image happened, or was first reported, on
+5–6 December 2026 (Saturday–Sunday in at least one time zone).
+24 numbered stories + sport.
 
 LEAD
 1. Nidal Hasan executed by firing squad at Fort Hood, Texas; first US
@@ -8,121 +9,109 @@ LEAD
    Supreme Court refused a final halt.
    - BBC 6 Dec 2026; Reuters 5 Dec 2026; Vocemundi 5 Dec 2026
 
+DAY IN NUMBERS (same stories as below): 26 (China tunnel), 5 (Hormuz
+tankers), 600,000+ (MI6 toll), $43,195 (Bitcoin), 1.4M (Gaza), 8 (mine).
+
 WAR & WORLD
-2. Pakistan: militants seized Barrick's Reko Diq gold mine (Balochistan);
+2. Iran: five oil tankers ablaze / hit mines in the Strait of Hormuz,
+   per Iranian claims (unverified); US F-16 crashed near the strait
+   Friday, pilot rescued by drone boat, friendly-fire investigation.
+   - Newsmriti headlines 6 Dec 2026; World News recap 6 Dec 2026;
+     BBC 5 Dec 2026; NBC 6 Dec 2026; Vocemundi 5 Dec 2026
+3. Pakistan: militants seized Barrick's Reko Diq gold mine (Balochistan);
    8 killed incl. 1 Australian + 2 South Africans; all 7 gunmen killed.
-   - BBC 6 Dec 2026; SCMP/Japan Today via SimpleLife 6 Dec 2026
-3. China: truck fire in Jikeng tunnel, Shenyang–Haikou expressway (Fujian)
+   - BBC 6 Dec 2026; SCMP/Japan Today via SimpleLife 6 Dec 2026;
+     Jist Feed 6 Dec 2026
+4. China: truck fire in Jikeng tunnel, Shenyang–Haikou expressway (Fujian)
    kills 26.
    - BBC 5 Dec 2026; Chinese state media via Vocemundi 5 Dec 2026
-4. Saudi-led coalition launches "decisive military response"; Houthis
-   threaten Riyadh.
-   - Japan Today via SimpleLife 6 Dec 2026
-5. US F-16 crashed near Strait of Hormuz (Friday); pilot rescued by drone
-   boat; friendly-fire investigation.
-   - BBC 5 Dec 2026; NBC 6 Dec 2026; Vocemundi 5 Dec 2026
-6. MI6 chief: 600,000+ Russian troops killed in Ukraine; Russian strikes
-   kill 25, damage German embassy in Kyiv.
+5. Ukraine: MI6 chief says 600,000+ Russian troops killed; Russian
+   strikes hit Kyiv, German embassy damaged.
    - Japan Today via SimpleLife 6 Dec 2026; Guardian/Reuters via Vocemundi
-7. Gaza: winter rain floods tent camps housing ~1.4M displaced; aid groups
-   warn of cold/disease; shelter-material limits remain.
+6. Gaza: winter rain floods tent camps housing ~1.4M displaced; aid
+   groups warn of cold/disease; shelter-material limits remain.
    - Vocemundi 6 Dec 2026
-8. Israel: Gadi Eisenkot races the Sunday 6 Dec mandate deadline to form a
-   government replacing Netanyahu; bloc 48 of 61 seats needed; no extension.
-   - Guardian/Al Jazeera via Vocemundi 4 Dec 2026; St Lucia Chronicle
-     5 Dec 2026; SA Jewish Report (JTA)
-9. Lebanon: Hezbollah launches political movement after 5 days of Beirut
-   protests over explosives-case referral.
-   - BBC 5 Dec 2026; Vocemundi 5 Dec 2026
+7. The Gambia: presidential election Saturday (glass marbles in drums);
+   President Barrow seeks a third term; results due Sunday, early
+   results put Barrow ahead in Banjul.
+   - Jist Feed 6 Dec 2026; World News recap 6 Dec 2026
 
 POWER · TECH · MONEY
-10. UN chief Guterres at Doha Forum: Hormuz could reopen if Iran's
-    enrichment rights accepted. Iran FM Araghchi: US bases are targets.
-    - Ming Pao via SimpleLife 6 Dec 2026; Al Jazeera via Vocemundi 5 Dec
-11. US: Democrats seek Iran-war leverage in shutdown talks; Trump defends
-    the war at Reagan National Defense Forum (Simi Valley).
-    - Japan Today via SimpleLife 6 Dec 2026; MASSIVE News 5 Dec 2026
-12. China: Shiyan-33 satellite missile-interception test (late Oct),
-    first known of its kind.
-    - Reuters exclusive via SimpleLife 6 Dec 2026
-13. AI: OpenAI + Anthropic say unreleased models found flaws in internet
+8. Israel: Gadi Eisenkot races the Sunday 6 Dec mandate deadline to form
+   a government replacing Netanyahu; welcomed six Bennett-party
+   defectors; bloc 48 of 61 seats needed; no extension.
+   - Newsmriti headlines 6 Dec 2026; Arab News bulletin 6 Dec 2026;
+     Guardian/Al Jazeera via Vocemundi 4 Dec 2026
+9. Diplomacy: UN chief Guterres at Doha Forum says Hormuz could reopen
+   if Iran's enrichment rights accepted; Saudi, Egyptian, Pakistani and
+   Turkish foreign ministers meet in Doha on mediation.
+   - Ming Pao via SimpleLife 6 Dec 2026; Al Jazeera via Vocemundi
+     5 Dec 2026; Arab News bulletin 6 Dec 2026
+10. AI: OpenAI + Anthropic say unreleased models found flaws in internet
     cryptography, disclosed to US government; MI6 warns of "potentially
     catastrophic" AI risks, urges West–China cooperation.
-    - The Verge via SimpleLife 6 Dec 2026; Guardian/Reuters via Vocemundi
-14. Nvidia delays 10-Q (material weaknesses); CEO Jensen Huang under
+    - The Verge via SimpleLife 6 Dec 2026; Guardian/Reuters via Vocemundi;
+      Minutes news stream 6 Dec 2026
+11. Nvidia delays 10-Q (material weaknesses); CEO Jensen Huang under
     independent investigation; "I don't recall" 138 times in testimony.
     - BBC 5 Dec 2026; UDN via SimpleLife 6 Dec 2026
-15. Markets: Bitcoin $43,195 at 2026-12-06 00:07 UTC, -3.65% on the day,
-    halved in a month; US lost 6,000 jobs in November; AI stocks dragged
-    Wall Street (Nvidia -7.81% Friday).
-    - Finnhub snapshot 6 Dec 2026; AP 4 Dec 2026; News-Live 6 Dec 2026
-16. Chips: TSMC breaks ground on 5th Arizona fab with Trump attending;
+12. Markets: Bitcoin $43,195 at 2026-12-06 00:07 UTC, -3.65% on the day,
+    halved in a month; US lost 6,000 jobs in November.
+    - Finnhub snapshot 6 Dec 2026; AP 4 Dec 2026; Jist Feed 6 Dec 2026
+13. Chips: TSMC breaks ground on 5th Arizona fab with Trump attending;
     $265bn total US investment; Trump warns of 300% tariffs.
     - LTN/UDN via SimpleLife 6 Dec 2026
-17. Europe: France to halve tourist visas for Russians (2025→2027, Barrot);
-    EU/NATO/Ukraine urge Russia to set talks date; Moscow summons UK/French
-    envoys over disputed call transcript.
-    - Vocemundi 5 Dec 2026 (Barrot; joint statement; envoys)
 
 PEOPLE · PLANET · PLACES
-18. John Bolton sentenced to 6 months (classified diary material).
-    - BBC 5 Dec 2026; Vocemundi 5 Dec 2026
-19. Luigi Mangione's lawyers seek max 25 years; "not a hero" letter;
-    sentencing 18 Dec.
-    - SCMP via SimpleLife 6 Dec 2026; NBC 6 Dec 2026
-20. Mike Waltz named White House press secretary from 1 January.
-    - BBC 5 Dec 2026; NBC 6 Dec 2026
-21. Second US judge blocks Trump's giant arch plan.
-    - BBC (US topics) 6 Dec 2026
-22. US storm complex: tornado/flood risk across the South through Sunday;
-    4+ dead in flash floods since 1 Dec.
-    - Wikipedia "December 2026 North American storm complex"; BeInsure
-      5 Dec 2026
-23. Migrant boat sinks off Tunisia: at least 23 dead incl. 4 children.
+14. John Bolton sentenced to 6 months (classified diary material);
+    Luigi Mangione's lawyers seek max 25 years; "not a hero" letter.
+    - BBC 5 Dec 2026; Vocemundi 5 Dec 2026; SCMP via SimpleLife
+      6 Dec 2026; NBC 6 Dec 2026
+15. Mike Waltz named White House press secretary from 1 January;
+    second US judge blocks Trump's giant arch plan.
+    - BBC 5–6 Dec 2026; NBC 6 Dec 2026
+16. US storm complex: tornado/flood risk across the South through
+    Sunday; 4+ dead in flash floods since 1 Dec.
+    - Wikipedia "December 2026 North American storm complex";
+      BeInsure 5 Dec 2026
+17. Migrant boat sinks off Tunisia: at least 23 dead incl. 4 children.
     - DW Africa 5 Dec 2026; Vocemundi 5 Dec 2026
-24. Second US child dies of congenital measles; CDC first measles alert
+18. Second US child dies of congenital measles; CDC first measles alert
     in over a year.
     - NBC 6 Dec 2026
-25. Greece takes national tax site offline after cyber-attack.
-    - BBC 5 Dec 2026
-26. Trump posthumously pardons Billie Holiday; renames San Bernardino
-    National Forest for John Wayne.
-    - BBC 5 Dec 2026
-27. Malaysia–Singapore 13th Leaders' Retreat (Tambun/Ipoh, 4–5 Dec):
-    Anwar–Wong joint statement; Woodlands settled; RTS Link due end-Feb
-    2027; bilateral trade +31.5% to RM397.71bn (9M 2026).
-    - PMO Singapore joint statement 5 Dec 2026; Malaysia Journal 5 Dec
-28. Australia: Federal Court rules Woolworths "Prices Dropped" misled
-    shoppers (all 12 sample products; case covers 266 products);
-    penalties to be set.
-    - ACCC media release 134/26, 4 Dec 2026; ABC News Australia
+19. Malaysia–Singapore 13th Leaders' Retreat (Tambun/Ipoh, 4–5 Dec):
+    Anwar–Wong joint statement; RTS Link due end-Feb 2027. Australia:
+    Federal Court rules Woolworths "Prices Dropped" misled shoppers.
+    - PMO Singapore joint statement 5 Dec 2026; ACCC media release
+      134/26, 4 Dec 2026; ABC News Australia
 
 ALSO TODAY
-29. Cuba condemns leaflet plane over Havana ("flagrant violation"); US
-    denies role. - BBC 5 Dec 2026; Vocemundi 4 Dec 2026
-30. Chinese Princeton neuroscience researcher released from ICE detention
-    (Virginia) after judge's ruling. - SCMP via Vocemundi 5 Dec 2026
-31. France deports Swedish climate academic Andreas Malm after Paris
-    detention. - Vocemundi 5 Dec 2026
-32. Syria's president arrives for Doha Forum 2026. - SoftwareVault global
-    news 6 Dec 2026
-33. Taiwan Premier Cho refuses countersignature an 11th time (NT$1tn
-    bills). - LTN via SimpleLife 6 Dec 2026
-34. Christine Lagarde elected WEF chair. - TheTrueStory current issue
+20. Saudi-led coalition launches "decisive military response"; Houthis
+    threaten Riyadh. - Japan Today via SimpleLife 6 Dec 2026;
+    Arab News bulletin 6 Dec 2026
+21. Lebanon: Hezbollah launches political movement after 5 days of
+    Beirut protests. - BBC 5 Dec 2026; Arab News bulletin 6 Dec 2026
+22. France to halve tourist visas for Russians (2025→2027, Barrot).
+    - Vocemundi 5 Dec 2026
+23. Greece takes national tax site offline after cyber-attack.
+    - BBC 5 Dec 2026
+24. India: delimitation / women quota Bill clears Parliament, goes to
+    states. NASA: Europa Clipper swings by Earth en route to Jupiter.
+    Venezuela: opposition leader Machado's convoy pelted with stones.
+    Cuba condemns leaflet plane over Havana; US denies role.
+    - Newsmriti headlines 6 Dec 2026; World News recap 6 Dec 2026;
+      BBC 5 Dec 2026
 
 SPORT (Saturday 5 Dec results; Sunday F1 finale)
-35. F1 Abu Dhabi GP qualifying: Isack Hadjar first career pole (1:23.956),
-    world champion Kimi Antonelli 2nd, Russell 3rd, Verstappen 4th;
-    season finale Sunday. - The Race/FIA via Dec 5 sports recap
-36. NBA Cup quarterfinals: Wembanyama 40 pts, Spurs 129–122 Mavericks
-    (Flagg 38); Hawks 107–98 76ers (LeBron 28). Football: Chelsea 3–0
-    Liverpool, Villa 3–3 Palace, Leeds 2–1 Ipswich, Bayern 1–0 Paderborn,
-    Leverkusen 3–1 Gladbach, Bologna 1–0 Roma, Toulouse 0–2 PSG. US
-    college: Utah 34–33 Texas Tech (Big 12 title), Boise State 28–17
-    SDSU. Cricket: South Africa beat Bangladesh by 123 runs (357/8 vs
-    234). Snooker: O'Sullivan exits UK Championship. MLB lockout begins.
-    - AP 5 Dec 2026; LiveScores 5 Dec 2026; Yardbarker 5 Dec 2026;
-      Daily Dose of Sports 5 Dec 2026; NBC news quiz 6 Dec 2026
+25. F1 Abu Dhabi GP qualifying: Isack Hadjar first career pole (1:23.956),
+    world champion Kimi Antonelli 2nd; season finale Sunday.
+    NBA Cup quarterfinals: Wembanyama 40 pts, Spurs 129–122 Mavericks;
+    Hawks 107–98 76ers. Football: Chelsea 3–0 Liverpool, Barcelona 4–1
+    Celta Vigo, Villa 3–3 Palace, Bayern 1–0 Paderborn, Toulouse 0–2 PSG.
+    US college: Indiana 31–21 UCLA (Big Ten title). MLB lockout begins.
+    - The Race/FIA via Dec 5 sports recap; AP 5 Dec 2026; LiveScores
+      5 Dec 2026; Newsmriti headlines 6 Dec 2026; Minutes stream
+      6 Dec 2026
 
 Deliberately excluded as not this day's news: Warren Buffett death
 (1 Dec), Sarov nuclear-centre fire (4 Dec), Edmundo González return
