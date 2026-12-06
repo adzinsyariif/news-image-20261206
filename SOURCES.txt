@@ -1,0 +1,54 @@
+SOURCES — news-image-20261206 (researched 6 Dec 2026 ~00:11 UTC)
+Each story on the image was first reported 5-6 Dec 2026.
+
+1. Nidal Hasan executed by firing squad at Fort Hood; first US military execution since 1961.
+   - BBC (via Jabulani Radio RSS, dated 6 Dec 2026); SimpleLife.news Daily News 6 Dec 2026 (Japan Today/BBC items)
+2. Pakistan Reko Diq (Barrick) mine attack: 8 killed incl. 3 foreigners (1 Australian, 2 South African), 5 Pakistanis; all 7 gunmen killed; dozens held hostage.
+   - BBC 6 Dec 2026; SCMP via SimpleLife 6 Dec 2026
+3. China expressway tunnel fire (Jikeng tunnel, Shenyang-Haikou expressway, Fujian) kills 26.
+   - BBC 5 Dec 2026; Japan Today via SimpleLife 6 Dec 2026; Global Times 5 Dec 2026
+4. Saudi-led coalition "decisive military response"; Houthis threaten Riyadh.
+   - Japan Today via SimpleLife 6 Dec 2026
+5. US F-16 crashed near Strait of Hormuz Friday; pilot rescued by unmanned boat; friendly-fire investigation.
+   - BBC 5 Dec 2026; WSJ via SimpleLife 6 Dec 2026; Al Jazeera live via GodsView 5 Dec 2026
+6. MI6 chief: 600,000+ Russian troops killed in Ukraine. Russian strikes kill 25, damage German embassy Kyiv.
+   - Japan Today via SimpleLife 6 Dec 2026; TheTrueStory current issue (CNBC items)
+7. UN chief Guterres at Doha: Hormuz could reopen if US respects Iran nuclear rights.
+   - Ming Pao via SimpleLife 6 Dec 2026
+8. Democrats seek leverage over Iran war in shutdown talks.
+   - Japan Today via SimpleLife 6 Dec 2026
+9. Hezbollah launches political movement after Beirut protests.
+   - BBC 5 Dec 2026
+10. Cuba condemns leaflet plane over Havana.
+    - BBC 5 Dec 2026
+11. China satellite-based missile interception test (Shiyan-33, late Oct).
+    - Reuters exclusive via LTN/SimpleLife 6 Dec 2026
+12. OpenAI + Anthropic: unreleased models found weaknesses in internet cryptography; post-quantum push. UK spy chief urges action on AI risks.
+    - The Verge / LTN via SimpleLife 6 Dec 2026; CNBC via TheTrueStory
+13. Nvidia delays 10-Q (material weaknesses), Huang under independent investigation; "I don't recall" x138 in closed-door testimony.
+    - UDN via SimpleLife 6 Dec 2026; BBC 5 Dec 2026
+14. Bitcoin ~$43,195 at 2026-12-06 00:07 UTC, -3.65% day, halved in a month on AI-encryption fears. US lost 6,000 jobs in November.
+    - Finnhub BTC snapshot 6 Dec 2026; News-Live 6 Dec 2026; TheTrueStory current issue
+15. TSMC 5th Arizona fab groundbreaking with Trump; $265bn total. Trump warns 300% tariffs.
+    - LTN/UDN via SimpleLife 6 Dec 2026
+16. Mike Waltz named White House press secretary from 1 Jan.
+    - BBC 5 Dec 2026; NBC via search 6 Dec 2026
+17. John Bolton sentenced 6 months (classified material). Mangione lawyers seek <=25 years; "not a hero" letter.
+    - BBC 5 Dec 2026; SCMP via SimpleLife 6 Dec 2026
+18. US storm complex: tornado/flood risk through 6 Dec; 4+ dead since 1 Dec.
+    - Wikipedia "December 2026 North American storm complex"; BeInsure 5 Dec 2026; Global Orbital roundup 6 Dec 2026
+19. Migrant boat capsizes off Tunisia, 23 dead.
+    - DW Africa / SAMAA via Hansen Intel 5 Dec 2026
+20. Greece tax site offline after cyber-attack.
+    - BBC 5 Dec 2026
+21. Second US child dies of congenital measles; CDC alert.
+    - NBC via search 6 Dec 2026
+22. Trump posthumously pardons Billie Holiday; renames San Bernardino National Forest for John Wayne.
+    - BBC 5 Dec 2026; NBC via search 6 Dec 2026
+23. Syria president arrives Doha Forum 2026. Taiwan Premier Cho refuses countersignature 11th time (NT$1tn). Christine Lagarde elected WEF chair.
+    - SoftwareVault global news 6 Dec 2026; LTN via SimpleLife 6 Dec 2026; TheTrueStory current issue
+24. Sport (5 Dec 2026): Chelsea 3-0 Liverpool, Bournemouth 0-2 Hull, Villa 3-3 Palace, Leeds 2-1 Ipswich; Bayern 1-0 Paderborn, Leverkusen 3-1 Gladbach; Bologna 1-0 Roma; Toulouse 0-2 PSG; Utah 34-33 Texas Tech, Boise State 28-17 SDSU, New Mexico 30-27 NDSU; MLB lockout begins.
+    - LiveScores 5 Dec 2026; NCAA/Yahoo via search 6 Dec 2026; NBC news quiz 6 Dec 2026
+
+Excluded on purpose: Warren Buffett death (1 Dec 2026, not this day's news);
+Estonia-Russia border closure (30 Nov); Kim Jong Un China visit (1-2 Dec).
