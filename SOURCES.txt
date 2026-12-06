@@ -1,118 +1,99 @@
-SOURCES — news-image-20261206 v3 (researched 6 Dec 2026, ~06:30 UTC)
+SOURCES - news-image-20261206 v4 (researched 6 Dec 2026, evening WIB)
 Every story on the image happened, or was first reported, on
-5–6 December 2026 (Saturday–Sunday in at least one time zone).
-24 numbered stories + sport.
+6 December 2026 in at least one time zone, except the Hasan
+execution (Saturday 5 Dec, reported 6 Dec), which the image and the
+footer label as Saturday. 1 lead + 12 cards + ticker + sport.
 
 LEAD
-1. Nidal Hasan executed by firing squad at Fort Hood, Texas; first US
-   military execution since 1961 (first by firing squad since 1945);
-   Supreme Court refused a final halt.
-   - BBC 6 Dec 2026; Reuters 5 Dec 2026; Vocemundi 5 Dec 2026
+1. Israel says it killed Hamas military chief Nafez Sbeih in an
+   overnight airstrike on Gaza City, early Sunday 6 Dec; fifth head
+   of Hamas's armed wing since Oct 2023. Medics said six people
+   died in total, including two children; Hamas had not confirmed.
+   - Reuters via TBS News / Duke FM / 947thebeast, 6 Dec 2026;
+     Xinhua via Chinaview, 6 Dec 2026; LaPresse, 6 Dec 2026
 
-DAY IN NUMBERS (same stories as below): 26 (China tunnel), 5 (Hormuz
-tankers), 600,000+ (MI6 toll), $43,195 (Bitcoin), 1.4M (Gaza), 8 (mine).
+CARDS
+2. Iran: IRGC said five oil tankers exploded and caught fire in the
+   eastern Strait of Hormuz on Saturday evening during unauthorised
+   ship-to-ship transfers; claims not independently verified. UKMTO
+   reported vessels struck near Fujairah.
+   - TBS News 6 Dec 2026; Interesting Engineering 6 Dec 2026;
+     Azernews 6 Dec 2026
+3. Ukraine: at least 12 killed in Russian attacks overnight and
+   Saturday; missiles targeted Kyiv and the Kaniv hydroelectric
+   station on the Dnipro, whose road crossing closed. Pope Leo
+   condemned attacks on Ukrainian civilians on Sunday 6 Dec.
+   - Reuters 5 Dec 2026 (via KTWB/WDSM); Reuters 6 Dec 2026
+     (Pope Leo Angelus); Zark News briefing 6 Dec 2026
+4. Pakistan: final official toll of 8 hostages killed in the
+   militant attack on Barrick's Reko Diq copper-gold mine camp,
+   Balochistan, including one Australian and two South Africans.
+   - Zark News briefing 6 Dec 2026 (Xinhua); Horizon daily
+     6 Dec 2026; NYT front-page digest 6 Dec 2026
+5. China: truck fire in the Jikeng Tunnel, Shenyang-Haikou
+   Expressway, Fujian, killed 26 late Friday, most of them bus
+   passengers trapped behind the burning vehicle.
+   - CCTV via Zark News briefing 6 Dec 2026
+6. Israel: Gadi Eisenkot faced a midnight Sunday 6 Dec deadline to
+   tell President Herzog he can form a government replacing
+   Netanyahu; his bloc held 47-48 of the 61 seats needed at midday.
+   - Reuters 6 Dec 2026; AP via KTBB 6 Dec 2026; Al Jazeera
+     explainer via EuropeSays 6 Dec 2026
+7. USA: Senator Chuck Schumer, 76, announced in an NYT interview
+   published Sunday 6 Dec that he will not seek re-election in
+   2028: "It's time to pass the torch."
+   - Reuters 6 Dec 2026; CNN 6 Dec 2026; AP via News9 6 Dec 2026
+8. The Gambia: with 64.15% of results reported by 10:00 GMT on
+   Sunday 6 Dec, President Adama Barrow led the marble-vote count
+   with 49.90%, seeking a third term; no winner declared.
+   - Alkamba Times results table via Lone Star Post 6 Dec 2026;
+     Zark News 6 Dec 2026
+9. Gaza: heavy rain flooded displacement tent camps; Gaza's
+   government media office said 11,130 more tents were flooded or
+   damaged overnight Fri-Sat across 53 sites. Pope Leo appealed
+   for an urgent humanitarian response on Sunday 6 Dec.
+   - Reuters 6 Dec 2026; Xinhua via Chinaview 6 Dec 2026;
+     The Other Side Asia 6 Dec 2026
+10. USA: Nidal Hasan executed by firing squad at Fort Hood, Texas,
+    on Saturday 5 Dec (reported 6 Dec) - first US military
+    execution since 1961; the Supreme Court refused a final halt.
+    - CNN 5-6 Dec 2026; AP via WVLT 5 Dec 2026; USA Today
+      5 Dec 2026
+11. AI: OpenAI and Anthropic said in a joint statement (Sat 5 Dec,
+    reported 6 Dec) that unreleased models separately found
+    weaknesses in the mathematics behind internet encryption,
+    reported to the US government; no immediate public threat.
+    - AP via WVLT 6 Dec 2026; BleepingComputer 5 Dec 2026;
+      Engadget 5 Dec 2026
+12. Australia: Meta said on Sunday 6 Dec it had barred 1,536,000
+    under-16 Facebook/Instagram accounts in the first year of
+    Australia's under-16 social media ban.
+    - Reuters 6 Dec 2026; TBS News 6 Dec 2026
+13. Money: Bitcoin traded near $43,800 on Sunday 6 Dec, down
+    about 27% in a week after a quantum-scare sell-off (CoinGecko
+    readings 6 Dec). US employers cut 6,000 jobs in November.
+    - FinanceFeeds 6 Dec 2026; CoinPaprika via CryptoCompass
+      6 Dec 2026; AP via Zark News briefing 6 Dec 2026
 
-WAR & WORLD
-2. Iran: five oil tankers ablaze / hit mines in the Strait of Hormuz,
-   per Iranian claims (unverified); US F-16 crashed near the strait
-   Friday, pilot rescued by drone boat, friendly-fire investigation.
-   - Newsmriti headlines 6 Dec 2026; World News recap 6 Dec 2026;
-     BBC 5 Dec 2026; NBC 6 Dec 2026; Vocemundi 5 Dec 2026
-3. Pakistan: militants seized Barrick's Reko Diq gold mine (Balochistan);
-   8 killed incl. 1 Australian + 2 South Africans; all 7 gunmen killed.
-   - BBC 6 Dec 2026; SCMP/Japan Today via SimpleLife 6 Dec 2026;
-     Jist Feed 6 Dec 2026
-4. China: truck fire in Jikeng tunnel, Shenyang–Haikou expressway (Fujian)
-   kills 26.
-   - BBC 5 Dec 2026; Chinese state media via Vocemundi 5 Dec 2026
-5. Ukraine: MI6 chief says 600,000+ Russian troops killed; Russian
-   strikes hit Kyiv, German embassy damaged.
-   - Japan Today via SimpleLife 6 Dec 2026; Guardian/Reuters via Vocemundi
-6. Gaza: winter rain floods tent camps housing ~1.4M displaced; aid
-   groups warn of cold/disease; shelter-material limits remain.
-   - Vocemundi 6 Dec 2026
-7. The Gambia: presidential election Saturday (glass marbles in drums);
-   President Barrow seeks a third term; results due Sunday, early
-   results put Barrow ahead in Banjul.
-   - Jist Feed 6 Dec 2026; World News recap 6 Dec 2026
+ALSO TODAY (ticker)
+14. Houthis threaten Al-Faisaliah tower and Aramco HQ in Riyadh;
+    Hezbollah launches political campaign in Lebanon; France to
+    halve tourist visas for Russians; Ecuador torrential rains
+    flood with at least 1 dead and 3 missing as El Nino
+    intensifies; Iran FM meets Gulf counterparts at Doha Forum.
+    - Horizon daily summary 6 Dec 2026; Interesting Engineering
+      6 Dec 2026 (Doha meeting)
 
-POWER · TECH · MONEY
-8. Israel: Gadi Eisenkot races the Sunday 6 Dec mandate deadline to form
-   a government replacing Netanyahu; welcomed six Bennett-party
-   defectors; bloc 48 of 61 seats needed; no extension.
-   - Newsmriti headlines 6 Dec 2026; Arab News bulletin 6 Dec 2026;
-     Guardian/Al Jazeera via Vocemundi 4 Dec 2026
-9. Diplomacy: UN chief Guterres at Doha Forum says Hormuz could reopen
-   if Iran's enrichment rights accepted; Saudi, Egyptian, Pakistani and
-   Turkish foreign ministers meet in Doha on mediation.
-   - Ming Pao via SimpleLife 6 Dec 2026; Al Jazeera via Vocemundi
-     5 Dec 2026; Arab News bulletin 6 Dec 2026
-10. AI: OpenAI + Anthropic say unreleased models found flaws in internet
-    cryptography, disclosed to US government; MI6 warns of "potentially
-    catastrophic" AI risks, urges West–China cooperation.
-    - The Verge via SimpleLife 6 Dec 2026; Guardian/Reuters via Vocemundi;
-      Minutes news stream 6 Dec 2026
-11. Nvidia delays 10-Q (material weaknesses); CEO Jensen Huang under
-    independent investigation; "I don't recall" 138 times in testimony.
-    - BBC 5 Dec 2026; UDN via SimpleLife 6 Dec 2026
-12. Markets: Bitcoin $43,195 at 2026-12-06 00:07 UTC, -3.65% on the day,
-    halved in a month; US lost 6,000 jobs in November.
-    - Finnhub snapshot 6 Dec 2026; AP 4 Dec 2026; Jist Feed 6 Dec 2026
-13. Chips: TSMC breaks ground on 5th Arizona fab with Trump attending;
-    $265bn total US investment; Trump warns of 300% tariffs.
-    - LTN/UDN via SimpleLife 6 Dec 2026
+SPORT
+15. F1 Abu Dhabi GP, season finale Sunday 6 Dec: Isack Hadjar
+    took his first career pole; world champion Kimi Antonelli
+    starts alongside him on the front row. Red Bull and McLaren
+    level in the fight for third in the constructors' standings.
+    - RacingNews365 live coverage 6 Dec 2026; Orthos News
+      6 Dec 2026; Crash.net live blog 6 Dec 2026
 
-PEOPLE · PLANET · PLACES
-14. John Bolton sentenced to 6 months (classified diary material);
-    Luigi Mangione's lawyers seek max 25 years; "not a hero" letter.
-    - BBC 5 Dec 2026; Vocemundi 5 Dec 2026; SCMP via SimpleLife
-      6 Dec 2026; NBC 6 Dec 2026
-15. Mike Waltz named White House press secretary from 1 January;
-    second US judge blocks Trump's giant arch plan.
-    - BBC 5–6 Dec 2026; NBC 6 Dec 2026
-16. US storm complex: tornado/flood risk across the South through
-    Sunday; 4+ dead in flash floods since 1 Dec.
-    - Wikipedia "December 2026 North American storm complex";
-      BeInsure 5 Dec 2026
-17. Migrant boat sinks off Tunisia: at least 23 dead incl. 4 children.
-    - DW Africa 5 Dec 2026; Vocemundi 5 Dec 2026
-18. Second US child dies of congenital measles; CDC first measles alert
-    in over a year.
-    - NBC 6 Dec 2026
-19. Malaysia–Singapore 13th Leaders' Retreat (Tambun/Ipoh, 4–5 Dec):
-    Anwar–Wong joint statement; RTS Link due end-Feb 2027. Australia:
-    Federal Court rules Woolworths "Prices Dropped" misled shoppers.
-    - PMO Singapore joint statement 5 Dec 2026; ACCC media release
-      134/26, 4 Dec 2026; ABC News Australia
-
-ALSO TODAY
-20. Saudi-led coalition launches "decisive military response"; Houthis
-    threaten Riyadh. - Japan Today via SimpleLife 6 Dec 2026;
-    Arab News bulletin 6 Dec 2026
-21. Lebanon: Hezbollah launches political movement after 5 days of
-    Beirut protests. - BBC 5 Dec 2026; Arab News bulletin 6 Dec 2026
-22. France to halve tourist visas for Russians (2025→2027, Barrot).
-    - Vocemundi 5 Dec 2026
-23. Greece takes national tax site offline after cyber-attack.
-    - BBC 5 Dec 2026
-24. India: delimitation / women quota Bill clears Parliament, goes to
-    states. NASA: Europa Clipper swings by Earth en route to Jupiter.
-    Venezuela: opposition leader Machado's convoy pelted with stones.
-    Cuba condemns leaflet plane over Havana; US denies role.
-    - Newsmriti headlines 6 Dec 2026; World News recap 6 Dec 2026;
-      BBC 5 Dec 2026
-
-SPORT (Saturday 5 Dec results; Sunday F1 finale)
-25. F1 Abu Dhabi GP qualifying: Isack Hadjar first career pole (1:23.956),
-    world champion Kimi Antonelli 2nd; season finale Sunday.
-    NBA Cup quarterfinals: Wembanyama 40 pts, Spurs 129–122 Mavericks;
-    Hawks 107–98 76ers. Football: Chelsea 3–0 Liverpool, Barcelona 4–1
-    Celta Vigo, Villa 3–3 Palace, Bayern 1–0 Paderborn, Toulouse 0–2 PSG.
-    US college: Indiana 31–21 UCLA (Big Ten title). MLB lockout begins.
-    - The Race/FIA via Dec 5 sports recap; AP 5 Dec 2026; LiveScores
-      5 Dec 2026; Newsmriti headlines 6 Dec 2026; Minutes stream
-      6 Dec 2026
-
-Deliberately excluded as not this day's news: Warren Buffett death
-(1 Dec), Sarov nuclear-centre fire (4 Dec), Edmundo González return
-(3 Dec), Indonesia Papua riots (4 Dec).
+Deliberately excluded after verification: Gaia DR4 star map
+(released 2 Dec, not 6 Dec); Indonesia Papua unrest toll of 62
+(announced 4-5 Dec, violence 1-2 Dec); v3 items that could not be
+re-verified from live sources (MI6 600,000 toll, TSMC Arizona fab,
+Nvidia 10-Q specifics, Bolton/Mangione/Waltz items).
