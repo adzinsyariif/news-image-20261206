@@ -1,36 +1,40 @@
-SOURCES - news-image-20261206 v4 (researched 6 Dec 2026, evening WIB)
+SOURCES - news-image-20261206 v5 (researched 6 Dec 2026, evening WIB)
 Every story on the image happened, or was first reported, on
-6 December 2026 in at least one time zone, except the Hasan
-execution (Saturday 5 Dec, reported 6 Dec), which the image and the
-footer label as Saturday. 1 lead + 12 cards + ticker + sport.
+6 December 2026 in at least one time zone, except the weekend stories
+whose decks name their real day (Hasan and Mangione: Saturday 5 Dec;
+measles announcement, Bolton sentencing and the Doha remarks:
+Friday 4 / Saturday 5 Dec, all reported and updated on Sunday 6 Dec).
+1 lead + 16 cards + ticker + sport.
 
 LEAD
-1. Israel says it killed Hamas military chief Nafez Sbeih in an
-   overnight airstrike on Gaza City, early Sunday 6 Dec; fifth head
-   of Hamas's armed wing since Oct 2023. Medics said six people
-   died in total, including two children; Hamas had not confirmed.
-   - Reuters via TBS News / Duke FM / 947thebeast, 6 Dec 2026;
-     Xinhua via Chinaview, 6 Dec 2026; LaPresse, 6 Dec 2026
+1. Israel's military said on Sunday 6 Dec it had killed Nafez Sbeih,
+   head of Hamas's armed wing, in an overnight airstrike on an
+   apartment building in Gaza City; he was the fifth commander of
+   the wing since Oct 2023. Hamas confirmed his death on Sunday.
+   Medics/residents said six people died in total, including two
+   children.
+   - Reuters 6 Dec 2026; AP 6 Dec 2026; Xinhua 6 Dec 2026
 
 CARDS
-2. Iran: IRGC said five oil tankers exploded and caught fire in the
-   eastern Strait of Hormuz on Saturday evening during unauthorised
-   ship-to-ship transfers; claims not independently verified. UKMTO
-   reported vessels struck near Fujairah.
+2. Iran: the IRGC said five oil tankers exploded and caught fire in
+   the eastern Strait of Hormuz on Saturday evening during
+   unauthorised ship-to-ship transfers; the claims were not
+   independently verified. UKMTO reported vessels struck near
+   Fujairah.
    - TBS News 6 Dec 2026; Interesting Engineering 6 Dec 2026;
      Azernews 6 Dec 2026
 3. Ukraine: at least 12 killed in Russian attacks overnight and
    Saturday; missiles targeted Kyiv and the Kaniv hydroelectric
    station on the Dnipro, whose road crossing closed. Pope Leo
    condemned attacks on Ukrainian civilians on Sunday 6 Dec.
-   - Reuters 5 Dec 2026 (via KTWB/WDSM); Reuters 6 Dec 2026
-     (Pope Leo Angelus); Zark News briefing 6 Dec 2026
+   - Reuters 5 Dec 2026; Reuters 6 Dec 2026 (Pope Leo Angelus);
+     Zark News briefing 6 Dec 2026
 4. Pakistan: final official toll of 8 hostages killed in the
    militant attack on Barrick's Reko Diq copper-gold mine camp,
    Balochistan, including one Australian and two South Africans.
    - Zark News briefing 6 Dec 2026 (Xinhua); Horizon daily
      6 Dec 2026; NYT front-page digest 6 Dec 2026
-5. China: truck fire in the Jikeng Tunnel, Shenyang-Haikou
+5. China: a truck fire in the Jikeng Tunnel, Shenyang-Haikou
    Expressway, Fujian, killed 26 late Friday, most of them bus
    passengers trapped behind the burning vehicle.
    - CCTV via Zark News briefing 6 Dec 2026
@@ -74,26 +78,85 @@ CARDS
     readings 6 Dec). US employers cut 6,000 jobs in November.
     - FinanceFeeds 6 Dec 2026; CoinPaprika via CryptoCompass
       6 Dec 2026; AP via Zark News briefing 6 Dec 2026
+14. Weather - USA (new in v5): a tornado outbreak tore through
+    southern states on Saturday night into Sunday 6 Dec; by Sunday
+    morning 77 tornado warnings, 185 severe-thunderstorm warnings
+    and 5 flash-flood warnings had been issued, with the Level 3
+    risk shifting into the Tennessee Valley on Sunday.
+    - Fox Weather, updated 6 Dec 2026 8:38am EST; weather.com
+      6 Dec 2026; Storm Prediction Center outlooks 5-6 Dec 2026
+15. Health - USA (new in v5): Indiana health officials announced
+    on Friday 4 Dec the state's first measles death in decades, a
+    DeKalb County baby born with congenital measles - the second
+    such US death in a week after a Wisconsin newborn announced
+    1 Dec. The CDC issued its first measles health alert in over
+    a year (HAN-00534, 4 Dec); Sunday reporting put the 2026 US
+    toll at 17 deaths (state counts; CDC counted 12 as of 3 Dec).
+    - Indiana Department of Health release 4 Dec 2026 via
+      Indiana Capital Chronicle; CDC HAN-00534 4 Dec 2026;
+      NBC News / Washington Post reporting 5-6 Dec 2026
+16. Diplomacy - Doha (new card in v5, ticker in v4): at the Doha
+    Forum on Saturday 5 Dec, UN Secretary-General Guterres said
+    the US-Iran conflict could be settled if Iran reopens the
+    Strait of Hormuz in return for US acceptance of capped
+    civilian uranium enrichment (up to 3.75% under the NPT,
+    under inspection). The two-day forum continued into Sunday.
+    - The Guardian 5 Dec 2026; EA WorldView update 6 Dec 2026;
+      Iran Daily Brief 6 Dec 2026
+17. US courts (new in v5): former national security adviser John
+    Bolton, 78, was sentenced on Friday 4 Dec in Maryland to six
+    months in prison plus a $2.25m fine for unlawfully retaining
+    national defence information in diary notes shared with his
+    wife and daughter. On Saturday 5 Dec Luigi Mangione's lawyers
+    asked a New York federal judge to cap his sentence at 25
+    years for killing UnitedHealthcare CEO Brian Thompson in
+    2024; prosecutors intend to seek life; sentencing 18 Dec.
+    - CNN / WSJ / USA Today 4 Dec 2026 (Bolton); Reuters / CNN /
+      People 5 Dec 2026 (Mangione)
 
 ALSO TODAY (ticker)
-14. Houthis threaten Al-Faisaliah tower and Aramco HQ in Riyadh;
+18. Houthis threaten Al-Faisaliah tower and Aramco HQ in Riyadh;
     Hezbollah launches political campaign in Lebanon; France to
     halve tourist visas for Russians; Ecuador torrential rains
     flood with at least 1 dead and 3 missing as El Nino
-    intensifies; Iran FM meets Gulf counterparts at Doha Forum.
-    - Horizon daily summary 6 Dec 2026; Interesting Engineering
-      6 Dec 2026 (Doha meeting)
+    intensifies.
+    - Horizon daily summary 6 Dec 2026
+19. USA: President Trump announced late Friday 4 Dec that UN
+    Ambassador Mike Waltz will become White House press secretary
+    from 1 January; Waltz spoke at the Reagan National Defense
+    Forum on Saturday.
+    - Reuters 5 Dec 2026; AP 5 Dec 2026
+20. Asia: Malaysia and Singapore closed their 13th Leaders'
+    Retreat in Tambun on Saturday 5 Dec; the joint statement said
+    the Johor Bahru-Singapore RTS Link remains on track for
+    passenger service in February 2027.
+    - PMO Singapore joint statement 5 Dec 2026; Bernama via
+      MalaysiaNow 5 Dec 2026
 
 SPORT
-15. F1 Abu Dhabi GP, season finale Sunday 6 Dec: Isack Hadjar
-    took his first career pole; world champion Kimi Antonelli
-    starts alongside him on the front row. Red Bull and McLaren
-    level in the fight for third in the constructors' standings.
-    - RacingNews365 live coverage 6 Dec 2026; Orthos News
-      6 Dec 2026; Crash.net live blog 6 Dec 2026
+21. F1 Abu Dhabi GP, season finale Sunday 6 Dec: Isack Hadjar
+    took his first career pole in Saturday qualifying; world
+    champion Kimi Antonelli starts alongside him on the front
+    row. Red Bull and McLaren went into the race level in the
+    fight for third in the constructors' standings. The race was
+    under way on Sunday when this page was drawn; no winner is
+    claimed.
+    - Reuters 5 Dec 2026 (qualifying); RacingNews365 / Crash.net
+      live coverage 6 Dec 2026
 
-Deliberately excluded after verification: Gaia DR4 star map
-(released 2 Dec, not 6 Dec); Indonesia Papua unrest toll of 62
-(announced 4-5 Dec, violence 1-2 Dec); v3 items that could not be
-re-verified from live sources (MI6 600,000 toll, TSMC Arizona fab,
-Nvidia 10-Q specifics, Bolton/Mangione/Waltz items).
+Deliberately excluded after verification on 6 Dec 2026:
+- Tunisia migrant boat (23 dead incl. 4 children): the boat sank
+  on Friday 4 Dec off Chebba/Mahdia and was first reported that
+  day (Reuters/AFP 4 Dec); no Sunday development verified, so it
+  is not shown as 6 Dec news.
+- TSMC fifth Arizona fab: groundbreaking ceremony was Friday
+  4 Dec (TSMC release / Reuters 4 Dec); not a 6 Dec event.
+- Nvidia 10-Q delay: late-filing notice and "material weakness"
+  disclosure were Friday 4 Dec after the close; the Senate
+  hearing was 3 Dec. Not a 6 Dec event.
+- MI6 "600,000+ Russian troops killed" (v3): could not be
+  re-verified from live sources; dropped, as in v4.
+- Bitcoin "halved in a month" (v3): wrong; v5 keeps the verified
+  ~27% weekly fall.
+- Gaia DR4 star map (released 2 Dec) and Indonesia Papua toll of
+  62 (announced 4-5 Dec): not 6 Dec events, as in v4.
